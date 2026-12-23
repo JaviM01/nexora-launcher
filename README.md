@@ -24,7 +24,7 @@ Nexora is a native Windows app written in Rust. There is no browser inside, no E
 | **While you play** | 0 MB of RAM and 0% CPU: it closes completely |
 | **In the background** | Nothing. No service, no tray icon, no startup entry. Windows itself handles the shortcut |
 | **While open** | About 26 MB of RAM and 0% CPU when idle |
-| **Opening it** | About 0.1 seconds |
+| **Opening it** | About 0.15 seconds |
 | **Size** | Under 1 MB |
 
 Measured on our own PC with version 0.6.0 and 16 games. Your numbers may vary slightly.
@@ -65,7 +65,7 @@ Nexora es un programa nativo de Windows escrito en Rust. No lleva un navegador d
 | **Mientras juegas** | 0 MB de RAM y 0 % de CPU: se cierra del todo |
 | **En segundo plano** | Nada. Ni servicios, ni icono junto al reloj, ni arranque con Windows. Del atajo se encarga el propio Windows |
 | **Abierta** | Unos 26 MB de RAM y 0 % de CPU en reposo |
-| **Al abrirla** | Unos 0,1 segundos |
+| **Al abrirla** | Unos 0,15 segundos |
 | **Tamaño** | Menos de 1 MB |
 
 Medido en nuestro PC con la versión 0.6.0 y 16 juegos. En el tuyo puede variar un poco.
