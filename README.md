@@ -13,8 +13,7 @@ All your PC games in a single window, in a tiny app written in Rust. When you op
 - Add any other game: pick its `.exe` or drag it into the window.
 - Opens with the keyboard shortcut you choose.
 - Updates itself.
-
-The app is currently in Spanish.
+- Available in English and Spanish.
 
 ### Built in Rust to be light
 
@@ -55,6 +54,7 @@ Todos tus juegos de PC en una sola ventana, con un programa diminuto hecho en Ru
 - Puedes añadir cualquier otro juego: elige su `.exe` o arrástralo a la ventana.
 - Se abre con el atajo de teclado que tú elijas.
 - Se actualiza sola.
+- Disponible en español e inglés.
 
 ### Hecho en Rust para que no pese
 
