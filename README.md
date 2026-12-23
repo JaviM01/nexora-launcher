@@ -4,7 +4,7 @@
 
 **English** | [Español](#español)
 
-All your PC games in a single window, in a tiny app written in Rust. When you open one, Nexora closes, so it uses nothing while you play.
+All your PC games in a single window, in a tiny app written in Rust. When you open one, the window closes, so it uses almost nothing while you play.
 
 **[Download nexora-setup.exe](https://github.com/JaviM01/nexora-launcher/releases/latest/download/nexora-setup.exe)** (under 1 MB, for 64-bit Windows 10 and 11)
 
@@ -21,13 +21,13 @@ Nexora is a native Windows app written in Rust. There is no browser inside, no E
 
 | | |
 |---|---|
-| **While you play** | 0 MB of RAM and 0% CPU: it closes completely |
-| **In the background** | Nothing. No service, no tray icon, no startup entry. Windows itself handles the shortcut |
+| **While you play** | About 2 MB of RAM and 0% CPU: the window closes completely |
+| **In the background** | A tiny windowless process that starts with Windows and only waits for your shortcut, so it always responds. It doesn't open over a full-screen game. You can turn it off in Settings and let Windows handle the shortcut |
 | **While open** | About 26 MB of RAM and 0% CPU when idle |
 | **Opening it** | About 0.15 seconds |
 | **Size** | Under 1 MB |
 
-Measured on our own PC with version 0.6.0 and 16 games. Your numbers may vary slightly.
+Measured on our own PC with 16 games: background use with version 0.8.0, the rest with 0.6.0. Your numbers may vary slightly.
 
 ### If Windows shows a warning when installing
 
@@ -45,7 +45,7 @@ In Windows, go to **Settings > Apps > Installed apps > Nexora Launcher > Uninsta
 
 ## Español
 
-Todos tus juegos de PC en una sola ventana, con un programa diminuto hecho en Rust. Al abrir uno, Nexora se cierra: no gasta nada mientras juegas.
+Todos tus juegos de PC en una sola ventana, con un programa diminuto hecho en Rust. Al abrir uno, la ventana se cierra: casi no gasta nada mientras juegas.
 
 **[Descargar nexora-setup.exe](https://github.com/JaviM01/nexora-launcher/releases/latest/download/nexora-setup.exe)** (menos de 1 MB, para Windows 10 y 11 de 64 bits)
 
@@ -62,13 +62,13 @@ Nexora es un programa nativo de Windows escrito en Rust. No lleva un navegador d
 
 | | |
 |---|---|
-| **Mientras juegas** | 0 MB de RAM y 0 % de CPU: se cierra del todo |
-| **En segundo plano** | Nada. Ni servicios, ni icono junto al reloj, ni arranque con Windows. Del atajo se encarga el propio Windows |
+| **Mientras juegas** | Unos 2 MB de RAM y 0 % de CPU: la ventana se cierra del todo |
+| **En segundo plano** | Un proceso diminuto y sin ventana que arranca con Windows y solo espera tu atajo, para que responda siempre. No se abre encima de un juego a pantalla completa. Se puede quitar en Ajustes y dejarle el atajo a Windows |
 | **Abierta** | Unos 26 MB de RAM y 0 % de CPU en reposo |
 | **Al abrirla** | Unos 0,15 segundos |
 | **Tamaño** | Menos de 1 MB |
 
-Medido en nuestro PC con la versión 0.6.0 y 16 juegos. En el tuyo puede variar un poco.
+Medido en nuestro PC con 16 juegos: el segundo plano con la versión 0.8.0 y lo demás con la 0.6.0. En el tuyo puede variar un poco.
 
 ### Si Windows avisa al instalar
 
