@@ -6,7 +6,8 @@ Todos tus juegos de PC en una sola ventana. Al abrir uno, Nexora se cierra: no g
 
 **[Descargar nexora-setup.exe](https://github.com/JaviM01/nexora-launcher/releases/latest/download/nexora-setup.exe)** (menos de 1 MB, para Windows 10 y 11 de 64 bits)
 
-- Encuentra solos los juegos de Steam, Epic y Riot, además de Roblox y Lunar Client.
+- Encuentra solos los juegos de Steam, Epic, Riot, Xbox, EA, Ubisoft, Battle.net y GOG, además de Roblox, Minecraft, Lunar Client y otros.
+- Pone el banner de cada juego y deja tus favoritos siempre al principio.
 - Puedes añadir cualquier otro juego: elige su `.exe` o arrástralo a la ventana.
 - Se abre con el atajo de teclado que tú elijas.
 - Se actualiza sola.
@@ -17,7 +18,7 @@ Puede salir «Windows protegió su PC», porque el programa no lleva un certific
 
 ## Qué datos envía
 
-Ninguno tuyo. Nexora solo se conecta a internet para mirar si hay una versión nueva (GitHub) y para descargar los banners de tus juegos (Steam y Epic), y para eso les pide la imagen de cada juego. No hay cuentas ni estadísticas.
+Ninguno tuyo. Nexora solo se conecta a internet para mirar si hay una versión nueva (GitHub) y para descargar los banners de tus juegos. Para eso busca el nombre de cada juego, también de los que añadas a mano, en Steam, Epic, GOG y Microsoft, o baja la imagen de la web de su creador. No hay cuentas ni estadísticas.
 
 ## Quitarla
 
